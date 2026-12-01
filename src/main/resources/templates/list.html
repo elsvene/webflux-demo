@@ -22,7 +22,7 @@
 		
 				const tbody = document.getElementById("sensorData");
 		
-				this.socket = new WebSocket([['ws:/localhost:8080/'+@{ws/stream}]]);
+				this.socket = new WebSocket([['ws://localhost:8080/'+@{ws/stream}]]);
 				
 				this.socket.onopen = (event) => this.socket.send("Socket offen!");
 				
